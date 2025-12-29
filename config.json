@@ -1,0 +1,10 @@
+{
+    "db": {
+        "host": "localhost",
+        "user": "root",
+        "password": "Admin123",
+        "database": "openmrs",
+        "view": "automation_export"
+    },
+    "output_dir": "output/"
+}
