@@ -43,6 +43,8 @@ def generate_audit_report(data, output_file):
         with open(output_file, "w") as file:
             file.write(report_text)
 
+        return total_records
+
     except Exception as e:
         print("Error: ", e)
 

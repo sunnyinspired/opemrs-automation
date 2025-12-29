@@ -2,11 +2,8 @@ import mysql.connector as db_connect
 import json
 from mysql.connector import Error
 
-def get_patients_data():
-    with open("config.json", "r") as config_file:
-        config_data = config_file.read()
-
-    config = json.loads(config_data)
+def get_patients_data(config):
+    
     db = config["db"]
 
 

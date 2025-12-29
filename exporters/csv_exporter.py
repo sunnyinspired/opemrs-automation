@@ -9,7 +9,7 @@ def export_to_csv(data, output_file):
             for record in data:
                 writer.writerow(record)
 
-        print(f"{len(data)} records written to {output_file} Successfully!")
+        return len(data)
     
     except Exception as e:
         print(f"Error: {e}")

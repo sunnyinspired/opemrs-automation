@@ -6,7 +6,7 @@ def export_to_json(data, output_file):
             json.dump(data, fp=file, indent=4)
             
 
-        print(f"{len(data)} records written to {output_file} Successfully!")
+        return len(data)
 
     except Exception as e:
         print(f"Error: {e}")

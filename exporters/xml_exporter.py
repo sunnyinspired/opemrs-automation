@@ -13,7 +13,7 @@ def export_to_xml(data, output_file):
         with open(output_file, "wb") as xml_file:
             tree.write(xml_file, encoding="utf-8", xml_declaration=True)
 
-        print(f"{len(data)} successfully exported to {output_file}")
+        return len(data)
 
     except Exception as e:
         print("Error: ", e)
